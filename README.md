@@ -72,7 +72,7 @@
 ### ⚙️ Frameworks & Libraries
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
@@ -83,37 +83,17 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA"/>
 </p>
 
 ---
 
-## 📈 GitHub Dashboard & Real-Time Stats
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Suarez-26">
-        <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Suarez-26&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&title_color=00f7ff&icon_color=00f7ff&text_color=ffffff&bg_color=0d1117" alt="Santiago's GitHub Stats" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Suarez-26">
-        <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Suarez-26&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=00f7ff&text_color=ffffff&bg_color=0d1117" alt="Top Languages" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <br/>
-      <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Suarez-26&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakNum=FFFFFF" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+## 📈 GitHub Activity / Actividad
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Suarez-26&theme=tokyo-night&area=true&hide_border=true&bg_color=0d1117" alt="Activity Graph" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=Suarez-26&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakNum=FFFFFF" alt="GitHub Streak" />
 </p>
 
 ---
@@ -123,7 +103,7 @@
 | Área | Objetivo | Estado |
 | :--- | :--- | :---: |
 | 🏗️ **Arquitectura de Software** | Diseño de sistemas distribuidos y patrones de código limpio | `EN PROGRESO` |
-| 💻 **Desarrollo Full Stack** | Construcción de aplicaciones web integrando React + Spring Boot / Django | `ACTIVO` |
+| 💻 **Desarrollo Full Stack** | Construcción de aplicaciones web integrando React + Spring Boot / FastAPI | `ACTIVO` |
 | 🎓 **Educación Tecnológica** | Creación de recursos didácticos para la enseñanza de programación | `CONTINUO` |
 
 ---
