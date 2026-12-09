@@ -1,38 +1,38 @@
-# 📚 Índice de Prácticas, Talleres y Ejercicios por Tecnología
+# 📚 Índice de prácticas, talleres y ejercicios por tecnología
 
 Este índice agrupa los repositorios públicos de práctica y aprendizaje de [@Suarez-26](https://github.com/Suarez-26), priorizando las **versiones canónicas** cuando existen variantes.
 
-> Los proyectos principales del portafolio se encuentran destacados en el [perfil principal](README.md): **[Portafolioweb](https://github.com/Suarez-26/Portafolioweb)**, **[Proyecto-n8n](https://github.com/Suarez-26/Proyecto-n8n)** y **[Learning-Management-System](https://github.com/Suarez-26/Learning-Management-System)**.
+> Los proyectos principales están destacados en el [perfil principal](README.md).
 
 ---
 
-## 🌐 HTML & CSS (Maquetación y Animaciones)
+## 🌐 HTML y CSS (maquetación y animaciones)
 
-| Repositorio | Descripción | Notas |
+| Repositorio | Descripción | Demo |
 | :--- | :--- | :--- |
-| **[Proyecto-html-](https://github.com/Suarez-26/Proyecto-html-)** | Maqueta web KARIO MEDIA en HTML y CSS | Alternativa destacable con demo |
-| **[Departamentos-de-Colombia](https://github.com/Suarez-26/Departamentos-de-Colombia)** | Mapa interactivo de Colombia (Amazonas, Meta, Santander) | **Versión canónica** (reemplaza a `Departamentos-de-colombia-html`) |
-| **[50-paginas-de-Landing](https://github.com/Suarez-26/50-paginas-de-Landing)** | Colección de maquetas de landing pages en HTML y CSS | Práctica de maquetación |
-| **[Actividad-FinalReview](https://github.com/Suarez-26/Actividad-FinalReview)** | Sitio estático *Hotel El Rincón del Carmen* (inicio, reservas y contacto) | Maquetación multipágina |
-| **[Actividad-landing](https://github.com/Suarez-26/Actividad-landing)** | Sección de tarjetas comparativas de planes en HTML y CSS | Práctica CSS |
-| **[Actividad-Animaciones-](https://github.com/Suarez-26/Actividad-Animaciones-)** | Animación con *sprite sheet* usando CSS `@keyframes` | Práctica de animaciones |
-| **[actividad-1-lineade-tiempo-html](https://github.com/Suarez-26/actividad-1-lineade-tiempo-html)** | Ejercicio introductorio de línea de tiempo en HTML | Fundamentos HTML |
-| **[actividad-listas-combinadas-html](https://github.com/Suarez-26/actividad-listas-combinadas-html)** | Ejercicio de listas ordenadas y desordenadas combinadas | Fundamentos HTML |
-| **[adtividad-3-listas-desordenadas-html](https://github.com/Suarez-26/adtividad-3-listas-desordenadas-html)** | Ejercicio de listas desordenadas en HTML | Fundamentos HTML |
-| **[evidencias-de-FlexBox](https://github.com/Suarez-26/evidencias-de-FlexBox)** | Capturas de evidencia de ejercicios con CSS Flexbox | Evidencia visual |
-| **[apoloweb](https://github.com/Suarez-26/apoloweb)** | Práctica inicial de estructura estática HTML/CSS/JS | Fundamentos web |
+| **[kario-media-landing](https://github.com/Suarez-26/kario-media-landing)** | Maqueta web KARIO MEDIA en HTML y CSS | [Ver demo](https://suarez-26.github.io/kario-media-landing/) |
+| **[Departamentos-de-Colombia](https://github.com/Suarez-26/Departamentos-de-Colombia)** | Mapa interactivo de Colombia (Amazonas, Meta y Santander) | [Ver demo](https://suarez-26.github.io/Departamentos-de-Colombia/) |
+| **[hotel-rincon-del-carmen](https://github.com/Suarez-26/hotel-rincon-del-carmen)** | Sitio estático multipágina *Hotel El Rincón del Carmen* (inicio, reservas y contacto) | [Ver demo](https://suarez-26.github.io/hotel-rincon-del-carmen/) |
+| **[landing-pages-practicas](https://github.com/Suarez-26/landing-pages-practicas)** | Colección de maquetas de landing pages en HTML y CSS | [Ver demo](https://suarez-26.github.io/landing-pages-practicas/) |
+| **[css-tarjetas-planes](https://github.com/Suarez-26/css-tarjetas-planes)** | Sección de tarjetas comparativas de planes en HTML y CSS | — |
+| **[css-animaciones-sprites](https://github.com/Suarez-26/css-animaciones-sprites)** | Animación con *sprite sheet* usando CSS `@keyframes` | — |
+| **[html-linea-de-tiempo](https://github.com/Suarez-26/html-linea-de-tiempo)** | Ejercicio introductorio de línea de tiempo en HTML | — |
+| **[html-listas-combinadas](https://github.com/Suarez-26/html-listas-combinadas)** | Ejercicio de listas ordenadas y desordenadas combinadas | — |
+| **[html-listas-desordenadas](https://github.com/Suarez-26/html-listas-desordenadas)** | Ejercicio de listas desordenadas en HTML | — |
+| **[evidencias-de-FlexBox](https://github.com/Suarez-26/evidencias-de-FlexBox)** | Capturas de evidencia de ejercicios con CSS Flexbox | — |
+| **[apoloweb](https://github.com/Suarez-26/apoloweb)** | Práctica inicial de estructura estática en HTML, CSS y JavaScript | — |
 
 ---
 
-## ⚡ JavaScript & Consumo de APIs
+## ⚡ JavaScript y consumo de APIs
 
-| Repositorio | Descripción | Notas |
+| Repositorio | Descripción | Demo |
 | :--- | :--- | :--- |
-| **[Actividad-API-NASA](https://github.com/Suarez-26/Actividad-API-NASA)** | Explorador APOD (Imagen Astronómica del Día) con favoritos en `localStorage` | Configurado con `DEMO_KEY` y clave local opcional |
-| **[API-Pok-mon](https://github.com/Suarez-26/API-Pok-mon)** | Pokédex web en JavaScript consumiendo PokéAPI | Fetch API + DOM |
-| **[JuegoCartas-API](https://github.com/Suarez-26/JuegoCartas-API)** | Juego de Blackjack 21 consumiendo Deck of Cards API | Fetch API + lógica de juego |
-| **[Ejercicios-de-javaScript](https://github.com/Suarez-26/Ejercicios-de-javaScript)** | Colección de ejercicios de lógica en JavaScript con índice | Práctica de fundamentos JS |
-| **[Agenda-contactos-API-](https://github.com/Suarez-26/Agenda-contactos-API-)** | Cliente web para gestión de contactos consumiendo una API REST local | Frontend de práctica |
+| **[nasa-apod-explorer](https://github.com/Suarez-26/nasa-apod-explorer)** | Explorador de la Imagen Astronómica del Día (APOD) de la NASA con favoritos en `localStorage` | [Ver demo](https://suarez-26.github.io/nasa-apod-explorer/) |
+| **[pokedex-pokeapi](https://github.com/Suarez-26/pokedex-pokeapi)** | Pokédex web en JavaScript que consume PokéAPI | [Ver demo](https://suarez-26.github.io/pokedex-pokeapi/) |
+| **[blackjack-deck-of-cards-api](https://github.com/Suarez-26/blackjack-deck-of-cards-api)** | Juego de Blackjack 21 que consume Deck of Cards API | [Ver demo](https://suarez-26.github.io/blackjack-deck-of-cards-api/) |
+| **[javascript-ejercicios](https://github.com/Suarez-26/javascript-ejercicios)** | Colección de ejercicios de lógica en JavaScript con índice | — |
+| **[agenda-contactos-api](https://github.com/Suarez-26/agenda-contactos-api)** | Cliente web para gestionar contactos contra una API REST local | — |
 
 ---
 
@@ -40,20 +40,20 @@ Este índice agrupa los repositorios públicos de práctica y aprendizaje de [@S
 
 | Repositorio | Descripción | Notas |
 | :--- | :--- | :--- |
-| **[proyecto.suarez.santiago](https://github.com/Suarez-26/proyecto.suarez.santiago)** | Administrador multimedia en consola con arquitectura modular y CRUD | Práctica modular |
-| **[Actividad_Restaurante_python](https://github.com/Suarez-26/Actividad_Restaurante_python)** | Gestor de pedidos de pizzería en consola con persistencia JSON | Módulos + JSON |
-| **[liga-betplay-python](https://github.com/Suarez-26/liga-betplay-python)** | Script de consola en Python para gestión de la Liga BetPlay | Fundamentos Python |
-| **[taller-guiado](https://github.com/Suarez-26/taller-guiado)** | Taller guiado de ejercicios básicos en Python con enunciados | Ejercicios paso a paso |
-| **[santiagosuarezhernandez_j3](https://github.com/Suarez-26/santiagosuarezhernandez_j3)** | Evaluación práctica con tres ejercicios de lógica en Python | Evidencia académica |
-| **[Chatbot-con-modelos-de-ollama](https://github.com/Suarez-26/Chatbot-con-modelos-de-ollama)** | Prototipo de chatbot conversacional en terminal usando Ollama (`deepseek-r1:7b`) | IA local |
+| **[chatbot-ollama-python](https://github.com/Suarez-26/chatbot-ollama-python)** | Chatbot conversacional en terminal con Ollama (`deepseek-r1:7b`) | IA local |
+| **[gestor-multimedia-python](https://github.com/Suarez-26/gestor-multimedia-python)** | Administrador multimedia en consola con arquitectura modular y CRUD | Práctica modular |
+| **[pizzeria-pedidos-python](https://github.com/Suarez-26/pizzeria-pedidos-python)** | Gestor de pedidos de pizzería en consola con persistencia JSON | Módulos + JSON |
+| **[liga-betplay-python](https://github.com/Suarez-26/liga-betplay-python)** | Script de consola para gestionar datos de la Liga BetPlay | Fundamentos |
+| **[taller-guiado](https://github.com/Suarez-26/taller-guiado)** | Taller guiado de ejercicios básicos en Python con enunciados | Paso a paso |
+| **[python-ejercicios-logica](https://github.com/Suarez-26/python-ejercicios-logica)** | Evaluación práctica con tres ejercicios de lógica en Python | Evidencia académica |
 
 ---
 
-## ☕ Java & Spring Boot
+## ☕ Java y Spring Boot
 
 | Repositorio | Descripción | Notas |
 | :--- | :--- | :--- |
-| **[Trabajo-en-clases](https://github.com/Suarez-26/Trabajo-en-clases)** | API REST de productos y ventas con Spring Boot, JWT y Swagger 3 | **Versión canónica** (reemplaza a la copia privada `Review-Springboot`) |
+| **[springboot-jwt-swagger-api](https://github.com/Suarez-26/springboot-jwt-swagger-api)** | API REST de productos y ventas con Spring Boot, JWT y Swagger | Versión canónica |
 
 ---
 
@@ -61,14 +61,14 @@ Este índice agrupa los repositorios públicos de práctica y aprendizaje de [@S
 
 | Repositorio | Descripción | Notas |
 | :--- | :--- | :--- |
-| **[RETO-SQL](https://github.com/Suarez-26/RETO-SQL)** | Esquema relacional de ventas en SQLite con diagrama ER | Modelado SQL |
+| **[sqlite-modelo-ventas](https://github.com/Suarez-26/sqlite-modelo-ventas)** | Esquema relacional de ventas en SQLite con diagrama ER | Modelado SQL |
 
 ---
 
-## 🤖 Automatización (n8n) & Otros
+## 🤖 Automatización (n8n) y otros
 
 | Repositorio | Descripción | Notas |
 | :--- | :--- | :--- |
-| **[Fujos-n8n-Domino-y-Automatizaci-n](https://github.com/Suarez-26/Fujos-n8n-Domino-y-Automatizaci-n)** | Colección de flujos de automatización en n8n organizados por niveles | Niveles 1 a 3 |
+| **[n8n-flujos-automatizacion](https://github.com/Suarez-26/n8n-flujos-automatizacion)** | Colección de flujos de automatización en n8n organizados por niveles | Niveles 1 a 3 |
 | **[examen-de-git](https://github.com/Suarez-26/examen-de-git)** | Evidencia práctica de control de versiones con Git | Evaluación académica |
-| **[GuiaDeEjercicios-Fisicos](https://github.com/Suarez-26/GuiaDeEjercicios-Fisicos)** | Guía estructurada en Markdown con enlaces internos | Documentación Markdown |
+| **[GuiaDeEjercicios-Fisicos](https://github.com/Suarez-26/GuiaDeEjercicios-Fisicos)** | Guía estructurada en Markdown con enlaces internos | Documentación |
