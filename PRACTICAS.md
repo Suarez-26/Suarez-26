@@ -19,7 +19,7 @@ Este índice agrupa los repositorios públicos de práctica y aprendizaje de [@S
 | **[html-linea-de-tiempo](https://github.com/Suarez-26/html-linea-de-tiempo)** | Ejercicio introductorio de línea de tiempo en HTML | — |
 | **[html-listas-combinadas](https://github.com/Suarez-26/html-listas-combinadas)** | Ejercicio de listas ordenadas y desordenadas combinadas | — |
 | **[html-listas-desordenadas](https://github.com/Suarez-26/html-listas-desordenadas)** | Ejercicio de listas desordenadas en HTML | — |
-| **[evidencias-de-FlexBox](https://github.com/Suarez-26/evidencias-de-FlexBox)** | Capturas de evidencia de ejercicios con CSS Flexbox | — |
+| **[css-flexbox-evidencias](https://github.com/Suarez-26/css-flexbox-evidencias)** | Capturas de evidencia de ejercicios con CSS Flexbox | — |
 | **[apoloweb](https://github.com/Suarez-26/apoloweb)** | Práctica inicial de estructura estática en HTML, CSS y JavaScript | — |
 
 ---
@@ -71,4 +71,4 @@ Este índice agrupa los repositorios públicos de práctica y aprendizaje de [@S
 | :--- | :--- | :--- |
 | **[n8n-flujos-automatizacion](https://github.com/Suarez-26/n8n-flujos-automatizacion)** | Colección de flujos de automatización en n8n organizados por niveles | Niveles 1 a 3 |
 | **[examen-de-git](https://github.com/Suarez-26/examen-de-git)** | Evidencia práctica de control de versiones con Git | Evaluación académica |
-| **[GuiaDeEjercicios-Fisicos](https://github.com/Suarez-26/GuiaDeEjercicios-Fisicos)** | Guía estructurada en Markdown con enlaces internos | Documentación |
+| **[guia-ejercicios-fisicos](https://github.com/Suarez-26/guia-ejercicios-fisicos)** | Guía estructurada en Markdown con enlaces internos | Documentación |
