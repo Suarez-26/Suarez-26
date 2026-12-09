@@ -47,7 +47,7 @@
 
 | Proyecto | Qué hace | Stack | Enlaces |
 | :--- | :--- | :--- | :--- |
-| **Justificaciones de inasistencia con n8n** | Recibe y clasifica justificaciones desde un formulario web y avisa por Telegram. | n8n · JavaScript · Telegram | [Código](https://github.com/Suarez-26/Proyecto-n8n) |
+| **Justificaciones de inasistencia con n8n** | Recibe y clasifica justificaciones desde un formulario web y avisa por Telegram. | n8n · JavaScript · Telegram | [Código](https://github.com/Suarez-26/n8n-justificaciones-inasistencia) |
 | **API REST con Spring Boot** | API de productos y ventas con autenticación JWT y documentación OpenAPI/Swagger. | Java · Spring Boot · JWT · Swagger | [Código](https://github.com/Suarez-26/springboot-jwt-swagger-api) |
 | **Learning Management System** | Catálogo de cursos y panel para gestionar docentes, módulos y lecciones. | JavaScript · HTML · CSS | [Demo](https://sunny-meringue-202d8e.netlify.app/) · [Código](https://github.com/Suarez-26/Learning-Management-System) |
 | **Chatbot con Ollama** | Chatbot conversacional en consola con un modelo de IA local (deepseek-r1). | Python · Ollama · LLM | [Código](https://github.com/Suarez-26/chatbot-ollama-python) |
