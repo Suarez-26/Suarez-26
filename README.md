@@ -16,20 +16,16 @@
 
 <br/>
 
-<div align="center">
-
 ```json
 {
   "desarrollador": "Santiago Suárez Hernández",
   "rol": "Desarrollador de software · Backend y automatización",
-  "ubicacion": "Colombia 🇨🇴",
+  "ubicacion": "Colombia",
   "estado": "🚀 Abierto a oportunidades y colaboraciones",
   "frase": "Codeo luego existo: cada línea es una clase, cada bug una lección.",
   "stack": ["Java", "Spring Boot", "Python", "FastAPI", "JavaScript", "React", "SQL", "n8n"]
 }
 ```
-
-</div>
 
 ---
 
