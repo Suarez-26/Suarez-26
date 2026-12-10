@@ -16,14 +16,14 @@
 
 <br/>
 
-```json
-{
-  "desarrollador": "Santiago Suárez Hernández",
-  "rol": "Desarrollador de software · Backend y automatización",
-  "ubicacion": "Colombia",
-  "estado": "🚀 Abierto a oportunidades y colaboraciones",
-  "frase": "Codeo luego existo: cada línea es una clase, cada bug una lección.",
-  "stack": ["Java", "Spring Boot", "Python", "FastAPI", "JavaScript", "React", "SQL", "n8n"]
+```java
+public class Desarrollador {
+    String nombre    = "Santiago Suárez Hernández";
+    String rol       = "Desarrollador de software · Backend y automatización";
+    String ubicacion = "Colombia";
+    String estado    = "🚀 Abierto a oportunidades y colaboraciones";
+    String frase     = "Codeo luego existo: cada línea es una clase, cada bug una lección.";
+    String[] stack   = {"Java", "Spring Boot", "Python", "FastAPI", "JavaScript", "React", "SQL", "n8n"};
 }
 ```
 
